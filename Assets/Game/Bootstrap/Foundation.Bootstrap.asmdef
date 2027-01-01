@@ -1,0 +1,13 @@
+{
+  "name": "Foundation.Bootstrap",
+  "rootNamespace": "Foundation.Bootstrap",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Systems",
+    "Foundation.UI",
+    "Foundation.Networking",
+    "Foundation.Save"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

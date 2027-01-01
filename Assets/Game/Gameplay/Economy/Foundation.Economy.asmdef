@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.Economy",
+  "rootNamespace": "Foundation.Economy",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Gameplay"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

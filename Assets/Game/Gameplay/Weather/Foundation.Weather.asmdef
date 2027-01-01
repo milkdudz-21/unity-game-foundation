@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.Weather",
+  "rootNamespace": "Foundation.Weather",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Gameplay"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

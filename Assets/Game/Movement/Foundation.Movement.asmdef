@@ -1,0 +1,9 @@
+{
+  "name": "Foundation.Movement",
+  "rootNamespace": "Foundation.Movement",
+  "references": [
+    "Foundation.Core"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Foundation.Core",
+  "rootNamespace": "Foundation.Core",
+  "references": [],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

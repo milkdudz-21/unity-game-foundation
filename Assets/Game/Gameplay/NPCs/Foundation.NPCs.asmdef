@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.NPCs",
+  "rootNamespace": "Foundation.NPCs",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Gameplay"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

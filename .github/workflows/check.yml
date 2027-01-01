@@ -1,0 +1,22 @@
+name: Foundation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 Tools/check.py --extract
+  editor:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && vars.UNITY_RUNNER == 'enabled'
+    runs-on: [self-hosted, Windows, unity-foundation]
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./Tools/verify.ps1 -Build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results
+          path: Results/*.xml

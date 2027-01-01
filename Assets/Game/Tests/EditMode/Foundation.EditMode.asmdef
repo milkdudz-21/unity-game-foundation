@@ -1,0 +1,25 @@
+{
+  "name": "Foundation.EditMode",
+  "rootNamespace": "Foundation.EditMode",
+  "references": [
+    "Foundation.Core",
+    "Foundation.UI",
+    "Foundation.Systems",
+    "Foundation.Bootstrap",
+    "Foundation.Networking",
+    "Unity.InputSystem",
+    "Unity.Addressables",
+    "Unity.ResourceManager"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false,
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

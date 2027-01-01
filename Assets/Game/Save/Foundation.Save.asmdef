@@ -1,0 +1,9 @@
+{
+  "name": "Foundation.Save",
+  "rootNamespace": "Foundation.Save",
+  "references": [
+    "Foundation.Core"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

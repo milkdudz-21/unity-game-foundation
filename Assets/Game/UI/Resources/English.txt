@@ -1,0 +1,16 @@
+boot.loading|Loading…|Shown while entering the world
+boot.failure|The game couldn’t start. Your saves are safe. Restart the game to try again.|Scene load failed before play
+common.unavailable|This isn’t available right now. Try again later.|Unknown message
+session.ready|Ready to play.|Entry succeeded
+session.offline|You’re offline. Check your connection and try again.|Before joining
+session.timeout|The connection timed out. Your last save is safe. Try joining again.|Before joining
+session.reconnect|Reconnecting…|Keep the session open
+session.recovered|You’re connected again. Resume play.|Recovery complete
+save.empty|No saves yet. Start a new game.|Empty slot list
+save.permission|The game can’t write to this folder. Your last save is safe. Choose another folder.|Before writing
+save.invalid|This save can’t be opened. The file hasn’t changed. Choose another save.|Validation failed
+save.success|Progress saved.|After commit
+save.slots.one|{0:N0} save|Slot count
+save.slots.other|{0:N0} saves|Slot count
+input.controller|Press the confirm button.|Controller hint
+input.other|Select to continue.|Pointer hint

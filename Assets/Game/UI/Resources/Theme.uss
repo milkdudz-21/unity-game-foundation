@@ -1,0 +1,13 @@
+.veil { flex-grow: 1; background-color: #081521; justify-content: center; align-items: center;
+ --ink: #f4eed9; --accent: #f4b859; --error: #ff9388; --gap: 16px; }
+.message { color: var(--ink); font-size: 30px; white-space: normal; max-width: 85%; -unity-text-align: middle-center; }
+.mark { width: 52px; height: 5px; margin-bottom: var(--gap); background-color: var(--accent); rotate: -8deg; }
+.panel, .card { background-color: #122c40; padding: 16px; }
+.action { min-height: 56px; min-width: 56px; background-color: #17394a; color: var(--ink); transition-property: background-color; transition-duration: 180ms; }
+.action:hover, .action.selected { background-color: #286073; }
+.action:focus { border-width: 3px; border-color: var(--accent); }
+.action:active { background-color: #944d17; }
+.action:disabled, .busy, .cooldown { opacity: 0.6; }
+.error { color: var(--error); }
+.progress, .icon, .glyph { -unity-background-image-tint-color: var(--accent); }
+.reduced .action { transition-duration: 0ms; }

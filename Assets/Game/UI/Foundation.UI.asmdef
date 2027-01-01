@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.UI",
+  "rootNamespace": "Foundation.UI",
+  "references": [
+    "Foundation.Core",
+    "Unity.InputSystem"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

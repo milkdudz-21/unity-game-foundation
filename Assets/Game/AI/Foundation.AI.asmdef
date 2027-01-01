@@ -1,0 +1,9 @@
+{
+  "name": "Foundation.AI",
+  "rootNamespace": "Foundation.AI",
+  "references": [
+    "Foundation.Core"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

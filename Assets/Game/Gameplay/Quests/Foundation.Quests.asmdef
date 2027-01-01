@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.Quests",
+  "rootNamespace": "Foundation.Quests",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Gameplay"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

@@ -1,0 +1,15 @@
+/Library/
+/Logs/
+/Temp/
+/UserSettings/
+/Build*/
+/obj/
+/.vs/
+/Results/
+*.csproj
+*.sln*
+*.user
+*.log
+.env*
+/Assets/StreamingAssets/aa*
+/ServerData/

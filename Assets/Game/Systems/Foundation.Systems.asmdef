@@ -1,0 +1,11 @@
+{
+  "name": "Foundation.Systems",
+  "rootNamespace": "Foundation.Systems",
+  "references": [
+    "Foundation.Core",
+    "Unity.Addressables",
+    "Unity.ResourceManager"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

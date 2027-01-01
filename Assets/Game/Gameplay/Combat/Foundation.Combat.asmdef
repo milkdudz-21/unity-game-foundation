@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.Combat",
+  "rootNamespace": "Foundation.Combat",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Gameplay"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

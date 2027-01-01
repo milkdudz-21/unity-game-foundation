@@ -1,0 +1,9 @@
+{
+  "name": "Foundation.Audio",
+  "rootNamespace": "Foundation.Audio",
+  "references": [
+    "Foundation.Core"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

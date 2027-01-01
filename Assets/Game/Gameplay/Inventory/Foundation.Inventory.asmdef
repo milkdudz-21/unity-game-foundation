@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.Inventory",
+  "rootNamespace": "Foundation.Inventory",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Gameplay"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

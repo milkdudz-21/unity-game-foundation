@@ -1,0 +1,9 @@
+{
+  "name": "Foundation.Networking",
+  "rootNamespace": "Foundation.Networking",
+  "references": [
+    "Foundation.Core"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

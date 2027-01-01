@@ -1,0 +1,10 @@
+{
+  "name": "Foundation.Dialogue",
+  "rootNamespace": "Foundation.Dialogue",
+  "references": [
+    "Foundation.Core",
+    "Foundation.Gameplay"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

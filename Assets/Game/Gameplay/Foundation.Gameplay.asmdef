@@ -1,0 +1,9 @@
+{
+  "name": "Foundation.Gameplay",
+  "rootNamespace": "Foundation.Gameplay",
+  "references": [
+    "Foundation.Core"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

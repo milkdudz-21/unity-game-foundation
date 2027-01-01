@@ -1,0 +1,14 @@
+common.unavailable
+session.ready
+session.offline
+session.timeout
+session.reconnect
+session.recovered
+save.empty
+save.permission
+save.invalid
+save.success
+save.slots.one
+save.slots.other
+input.controller
+input.other

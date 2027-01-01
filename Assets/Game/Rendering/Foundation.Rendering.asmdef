@@ -1,0 +1,9 @@
+{
+  "name": "Foundation.Rendering",
+  "rootNamespace": "Foundation.Rendering",
+  "references": [
+    "Foundation.Core"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

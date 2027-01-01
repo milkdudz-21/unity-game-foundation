@@ -1,0 +1,13 @@
+{
+  "name": "Foundation.Editor",
+  "rootNamespace": "Foundation.Editor",
+  "references": [
+    "Unity.Addressables.Editor",
+    "Unity.Addressables"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false,
+  "includePlatforms": [
+    "Editor"
+  ]
+}
