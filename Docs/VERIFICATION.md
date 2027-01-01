@@ -19,3 +19,5 @@ GitHub Actions runs the Python checks on pushes and pull requests. Dispatch the 
 Run LocalesAndGlyphs interactively with the Game view visible. Review Results/en-US.png (loading), en-XA.png (expanded copy) and ar-XB.png (direction stress). Capture Gameplay separately after entry and boot failure in a disposable test configuration with Gameplay excluded. Crop to the player surface, inspect for private details and add captioned captures to README. Repeat after theme or locale changes. Batch mode skips captures. A visual review is still required before release.
 
 Flow checks safe inset arithmetic and device classification with virtual devices. It does not exercise real hardware switching or navigate rendered menus. Contact fixtures test queries, not a full movement controller. See MOTION.md and UI.md for outstanding acceptance work.
+
+The [initial GitHub preflight](https://github.com/milkdudz-21/unity-game-foundation/actions/runs/53121405008) passed. The final local ./Tools/verify.ps1 -Build invocation passed Python checks and stopped at Prepare with the same license error 198. The editor suites and build did not run.
